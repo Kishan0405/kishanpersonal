@@ -55,6 +55,14 @@ export default function DetailedProjectsPage() {
       <div className="absolute bottom-10 right-1/12 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl pointer-events-none dark:block hidden" />
 
       <div className="max-w-7xl mx-auto px-6 py-12 relative z-10">
+        <button
+          onClick={navigateToHome}
+          className="inline-flex items-center gap-2 mb-8 px-4 py-2 text-sm font-semibold text-gray-600 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 bg-white/80 dark:bg-gray-900/60 border border-gray-200 dark:border-blue-900/30 rounded-xl hover:border-blue-500/30 transition-all duration-300 cursor-pointer shadow-xs"
+        >
+          <ArrowLeft className="w-4 h-4" />
+          Back to Home
+        </button>
+
         <div className="text-center mb-16 max-w-3xl mx-auto">
           <h1 className="text-5xl font-bold text-center mb-4 text-gray-900 dark:text-white">
             MY PROJECTS
